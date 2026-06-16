@@ -16,6 +16,8 @@ import Bikes from './Component1/Bikes'
 import Trucks from './Component1/Trucks'
 
 import Button from '@mui/material/Button';
+import Home from './Component1/Home'
+import Result from './Component1/Result'
 function App() {
  
     return (
@@ -33,13 +35,20 @@ function App() {
         <Route path = '/Truck' element={<Trucks/>} />
       </Routes>
     </Router> */}
-    <button>
-      Click Me
-    </button>
-    <div style={{ padding: "20px" }}>
-      <Button variant="contained">
-        Click Me
-      </Button>
+    {/* <div>
+      <Router>
+        <nav className='navbar'>
+          <NavLink to = "/">Home </NavLink>
+        </nav>
+        <Routes>
+        <Route path = "/" element={<Home/>}></Route>
+        <Route path = "/result/:regno" element = {<Result/>}></Route>
+      </Routes>
+      </Router>
+    </div> */}
+
+    <div>
+      <OCRForm/>
     </div>
     </>
   )
